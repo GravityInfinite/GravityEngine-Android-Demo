@@ -156,18 +156,18 @@ public class ClickTestActivity extends AppCompatActivity implements ScreenAutoTr
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         // Handle item selection
-        switch (item.getItemId()) {
-            case R.id.menu_item1:
-                Toast.makeText(ClickTestActivity.this, "Menu 1 selected", Toast.LENGTH_SHORT).show();
-                return true;
-            case R.id.menu_item2:
-                Toast.makeText(ClickTestActivity.this, "Menu 2 selected", Toast.LENGTH_SHORT).show();
-                return true;
-            case R.id.menu_item3:
-                Toast.makeText(ClickTestActivity.this, "Menu 3 selected", Toast.LENGTH_SHORT).show();
-                return true;
-            default:
-                return super.onOptionsItemSelected(item);
+        int id = item.getItemId();
+        if(id == R.id.menu_item1){
+            Toast.makeText(ClickTestActivity.this, "Menu 1 selected", Toast.LENGTH_SHORT).show();
+            return true;
+        }else if(id == R.id.menu_item2){
+            Toast.makeText(ClickTestActivity.this, "Menu 2 selected", Toast.LENGTH_SHORT).show();
+            return true;
+        }else if(id == R.id.menu_item3){
+            Toast.makeText(ClickTestActivity.this, "Menu 3 selected", Toast.LENGTH_SHORT).show();
+            return true;
+        }else{
+            return super.onOptionsItemSelected(item);
         }
     }
 

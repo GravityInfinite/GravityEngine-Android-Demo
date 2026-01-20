@@ -1,15 +1,17 @@
 plugins {
     id 'com.android.application'
     id 'com.pengxr.easyprivacy'
-    id'cn.gravity.android'
+    id 'cn.gravity.android'
 }
 
 android {
     compileSdkVersion rootProject.android.compileSdkVersion
     buildToolsVersion rootProject.android.buildToolsVersion
+    namespace("com.plutus.common")
+
 
     defaultConfig {
-        applicationId "com.plutus.qmkfd.android"
+        applicationId "com.plutus.common"
         minSdkVersion rootProject.android.minSdkVersion
         targetSdkVersion rootProject.android.targetSdkVersion
         versionCode 12

@@ -1,2 +1,2 @@
 include ':app'
-rootProject.name = "Turbo-Android-Demo"
+rootProject.name = "GravityEngine-Android-Demo"
